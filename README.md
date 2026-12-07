@@ -553,7 +553,9 @@ body {
 ```
 
 ## OUTPUT:
-![alt text]({D82D250B-299D-49E2-84B7-FB4A6976A0DF}.png)
+<img width="1873" height="881" alt="{A76FBC96-8E5D-4190-9D46-9DEAB334D3CA}" src="https://github.com/user-attachments/assets/011acba4-c4c9-484c-b164-d1c2e06f9d94" />
+<img width="1873" height="862" alt="{C6669C38-934D-444C-9A88-BDB40E300A20}" src="https://github.com/user-attachments/assets/3c6b1ec9-ce0f-4241-8527-e59ad099e825" />
+
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
