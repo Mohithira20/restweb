@@ -553,8 +553,11 @@ body {
 ```
 
 ## OUTPUT:
-<img width="1873" height="881" alt="{A76FBC96-8E5D-4190-9D46-9DEAB334D3CA}" src="https://github.com/user-attachments/assets/011acba4-c4c9-484c-b164-d1c2e06f9d94" />
-<img width="1873" height="862" alt="{C6669C38-934D-444C-9A88-BDB40E300A20}" src="https://github.com/user-attachments/assets/3c6b1ec9-ce0f-4241-8527-e59ad099e825" />
+<img width="1600" height="764" alt="WhatsApp Image 2026-12-08 at 2 44 23 PM" src="https://github.com/user-attachments/assets/b9b6555a-b0ce-4c96-bea0-d2dd459a255b" />
+<img width="1600" height="674" alt="WhatsApp Image 2026-12-08 at 2 44 23 PM (1)" src="https://github.com/user-attachments/assets/20bdb019-37c0-4a78-a8db-62ad611a56b9" />
+<img width="1600" height="472" alt="WhatsApp Image 2026-12-08 at 2 44 23 PM (2)" src="https://github.com/user-attachments/assets/f00511a1-b5bc-459a-91e5-ec1e2b46cac0" />
+
+<img width="1600" height="559" alt="WhatsApp Image 2026-12-08 at 2 44 23 PM (3)" src="https://github.com/user-attachments/assets/19302eb0-c9d2-472f-8846-5a393e2c55fd" />
 
 
 ## RESULT:
